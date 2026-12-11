@@ -34,7 +34,7 @@ RUN curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key \
     apt-get install -y --no-install-recommends nodejs && \
     rm -rf /var/lib/apt/lists/*
 
-RUN npx -y playwright-core@1.65.0 install-deps chromium
+RUN npx -y playwright-core@1.65.0 install-deps chromium firefox
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl git-lfs age ca-certificates zip libatomic1 \
